@@ -331,6 +331,8 @@ int main(void)
     int timeout_in_ms = CONFIG_BOOT_SERIAL_WAIT_FOR_DFU_TIMEOUT;
     uint32_t start = k_uptime_get_32();
 
+    BOOT_LOG_INF("MCUBoot serial wait for DFU: %dms", timeout_in_ms);
+
 #ifdef CONFIG_MCUBOOT_INDICATION_LED
     io_led_set(1);
 #endif
