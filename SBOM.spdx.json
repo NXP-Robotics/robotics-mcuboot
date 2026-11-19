@@ -1,0 +1,126 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-11-19T09:55:15Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "robotics-mcuboot-0.8.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/34394c98-4022-4364-a823-dc73961171f9",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-34394c98-4022-4364-a823-dc73961171f9",
+      "name": "robotics-mcuboot",
+      "versionInfo": "0.8.0",
+      "licenseConcluded": "(Apache-2.0)",
+      "licenseDeclared": "(Apache-2.0)",
+      "downloadLocation": "https://github.com/NXP-Robotics/robotics-mcuboot",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-5f930c9a-16c4-4e6f-83be-338af1b3c535",
+      "name": "imgtool",
+      "versionInfo": "2.3.0",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "homepage": "http://github.com/JuulLabs-OSS/mcuboot",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: pypi",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "28e141a2-1559-436a-b256-9c6dfcd8f200",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/imgtool@2.3.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-a4123ef1-83eb-46e3-b570-428a0f5f98cc",
+      "name": "intel/tinycrypt",
+      "versionInfo": "v0.2.7",
+      "licenseConcluded": "(BSD-2-Clause AND BSD-3-Clause)",
+      "licenseDeclared": "(BSD-2-Clause AND BSD-3-Clause)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: intel",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "4c977324-2511-4555-a58a-997d6a240903",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/intel/tinycrypt@v0.2.7",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-db44d51f-015e-471b-afc8-652ddc77e8b6",
+      "name": "mcu-tools/mcuboot",
+      "versionInfo": "v2.4.0",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "homepage": "https://mcuboot.com/",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: mcu-tools",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:mcu-tools:mcuboot:2.4.0:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f7e29d2b-a0e5-42b0-bd4e-49e8dfc76cd4",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/mcu-tools/mcuboot@v2.4.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-34394c98-4022-4364-a823-dc73961171f9"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-34394c98-4022-4364-a823-dc73961171f9",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-5f930c9a-16c4-4e6f-83be-338af1b3c535"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-34394c98-4022-4364-a823-dc73961171f9",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-a4123ef1-83eb-46e3-b570-428a0f5f98cc"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-34394c98-4022-4364-a823-dc73961171f9",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-db44d51f-015e-471b-afc8-652ddc77e8b6"
+    }
+  ]
+}
